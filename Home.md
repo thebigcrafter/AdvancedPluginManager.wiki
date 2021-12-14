@@ -1,4 +1,4 @@
-# Documentation Home
+## Documentation Home
 
 This is the AdvancedPluginManager official documentation.
 
