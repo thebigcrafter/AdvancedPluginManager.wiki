@@ -31,5 +31,5 @@
 `file` must be an URL.
 
 # Upload Release.json and Plugins.json to your host
-You can you [GitHub Pages](https://pages.github.com/) or another host providers.
+You can use [GitHub Pages](https://pages.github.com/) or another host providers.
 Add your repository to APM by using this command `apm add-repo <url>`
